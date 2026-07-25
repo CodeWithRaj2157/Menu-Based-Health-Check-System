@@ -88,5 +88,5 @@ Feel free to fork this repository, enhance the script, and submit pull requests!
 This project is licensed under the MIT License.
 
 ## Author
-DevOps Institute Mumbai
+Rajendra Bade
 
